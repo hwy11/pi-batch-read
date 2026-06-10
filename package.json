@@ -1,0 +1,11 @@
+{
+  "name": "pi-batch-read",
+  "version": "1.0.0",
+  "description": "Pi extension providing batch_read tool for concurrent file reading",
+  "keywords": ["pi-package", "pi-extension", "batch-read", "concurrent"],
+  "author": "hwy",
+  "license": "MIT",
+  "pi": {
+    "extensions": ["./index.ts"]
+  }
+}
